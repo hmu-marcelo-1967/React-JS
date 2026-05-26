@@ -1,0 +1,13 @@
+:root {
+  --verde-pastel: #e2ecc8;
+  --verde-oscuro: #4d6040;
+  --marron-oscuro: #4a3319;
+  --marron-claro: #8d775f;
+  --blanco-crema: #faf9f5;
+}
+body {
+  background-color: var(--blanco-crema);
+  color: var(--marron-oscuro);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}

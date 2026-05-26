@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nombre": "Vino Malbec Reserva", "precio": 4500, "categoria": "Vinos", "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400", "descripcion": "Un exquisito Malbec con notas de frutos rojos y maduración en roble." },
+  { "id": 2, "nombre": "Cerveza IPA Artesanal", "precio": 1200, "categoria": "Cervezas", "imagen": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=400", "descripcion": "Cerveza con intenso aroma a lúpulo y amargor perfecto." },
+  { "id": 3, "nombre": "Whisky Single Malt", "precio": 18000, "categoria": "Destilados", "imagen": "https://th.bing.com/th/id/OIP.0DeH5TzXKZqEAW009tChXAHaE8?w=203&h=135&c=7&r=0&o=7&pid=1.7&rm=3", "descripcion": "Whisky ahumado de malta pura, madurado por 12 años." },
+  { "id": 4, "nombre": "Vino Chardonnay", "precio": 3800, "categoria": "Vinos", "imagen": "https://images.unsplash.com/photo-1553456558-aff63285bdd1?w=400", "descripcion": "Blanco fresco con notas cítricas y de manzana verde." },
+  { "id": 5, "nombre": "Gin Premium", "precio": 7500, "categoria": "Destilados", "imagen": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400", "descripcion": "Destilado con botánicos seleccionados y un toque sutil de enebro." },
+  { "id": 6, "nombre": "Champagne Brut Nature", "precio": 9200, "categoria": "Espumantes", "imagen": "https://th.bing.com/th/id/OIP.lCRZGr28CkuzgJwYADLqpgHaHa?w=206&h=220&c=7&r=0&o=7&pid=1.7&rm=3", "descripcion": "Burbujas finas y persistentes, ideal para celebraciones especiales." },
+  { "id": 7, "nombre": "Cerveza Stout", "precio": 1250, "categoria": "Cervezas", "imagen": "https://images.unsplash.com/photo-1600788886242-5c96aabe3757?w=400", "descripcion": "Cerveza negra con notas intensas a café y chocolate amargo." },
+  { "id": 8, "nombre": "Vino Cabernet Sauvignon", "precio": 4100, "categoria": "Vinos", "imagen": "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=400", "descripcion": "Cuerpo robusto, ideal para acompañar carnes rojas asadas." },
+  { "id": 9, "nombre": "Licor de Café Artesanal", "precio": 3200, "categoria": "Licores", "imagen": "https://images.unsplash.com/photo-1560512823-829485b8bf24?w=400", "descripcion": "Dulce y equilibrado, elaborado con granos de café seleccionados." },
+  { "id": 10, "nombre": "Fernet Tradicional", "precio": 5500, "categoria": "Destilados", "imagen": "https://th.bing.com/th/id/OIP.bt4IGeiU-RAX0kfID_KrOAHaHa?w=179&h=180&c=7&r=0&o=7&pid=1.7&rm=3", "descripcion": "El clásico aperitivo herbario, ideal para compartir con amigos." }
+]

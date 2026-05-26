@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nombre": "Carlos Mendoza", "puesto": "Sommelier Principal", "foto": "https://randomuser.me/api/portraits/men/32.jpg" },
+  { "id": 2, "nombre": "Ana Clara Silva", "puesto": "Especialista en Ventas", "foto": "https://randomuser.me/api/portraits/women/44.jpg" },
+  { "id": 3, "nombre": "Mateo Rossi", "puesto": "Encargado de Logística", "foto": "https://randomuser.me/api/portraits/men/46.jpg" },
+  { "id": 4, "nombre": "Sofía Benítez", "puesto": "Directora de Calidad", "foto": "https://randomuser.me/api/portraits/women/12.jpg" }
+]
